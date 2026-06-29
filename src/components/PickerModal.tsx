@@ -78,16 +78,16 @@ export default function PickerModal({
           <label htmlFor="pseudo">Pseudo du joueur</label>
           <input
             id="pseudo"
+            ref={searchRef}
             className="text-in"
             value={pendingPseudo}
-            placeholder="ex. Sélûn"
+            placeholder="ex. Buzz"
             onChange={(e) => setPendingPseudo(e.target.value)}
             onKeyDown={(e) => e.key === "Enter" && confirm()}
           />
         </div>
 
         <input
-          ref={searchRef}
           className="text-in search"
           value={q}
           placeholder="Rechercher un spécialiste…"

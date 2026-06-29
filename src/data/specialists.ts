@@ -68,7 +68,7 @@ export const SPECIALISTS: Specialist[] = [
   { id: 4485, name: "Arts mystiques", cls: "ma", icon: 32560 },
   { id: 4437, name: "Maître loup", cls: "ma", icon: 32564 },
   { id: 4532, name: "Guerrier-démon", cls: "ma", icon: 32566 },
-  { id: 4580, name: "Druide ardent", cls: "ma", icon: 32574 },
+  { id: 4580, name: "Druide ardent", cls: "ma", icon: 32582 },
   { id: 8524, name: "Hydraupoing", cls: "ma", icon: 32594 },
   { id: 8715, name: "Foudroyeur", cls: "ma", icon: 32606 },
 
