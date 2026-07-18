@@ -23,7 +23,7 @@ export function emptyPlacement(): Placement {
   return { specId: null, pseudo: "", dx: 0, dy: 0 };
 }
 
-export function emptyTeam(name = "Nouvelle équipe"): Team {
+export function emptyTeam(name = "team"): Team {
   return {
     name,
     slots: Array.from({ length: SLOT_COUNT }, emptyPlacement),

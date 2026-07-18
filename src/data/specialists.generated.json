@@ -55,6 +55,11 @@
     "name": "Carte de spécialiste : broyeur de pierre"
   },
   {
+    "id": 8889,
+    "icon": 32608,
+    "name": "Carte de spécialiste : Achille"
+  },
+  {
     "id": 903,
     "icon": 32506,
     "name": "Ranger"
@@ -108,6 +113,11 @@
     "id": 8713,
     "icon": 32602,
     "name": "Carte de spécialiste : Chasseur nébuleux"
+  },
+  {
+    "id": 8890,
+    "icon": 32610,
+    "name": "Carte de spécialiste : Amiral Yi"
   },
   {
     "id": 905,
@@ -165,6 +175,11 @@
     "name": "Carte de spécialiste : Tempête de feu"
   },
   {
+    "id": 8891,
+    "icon": 32612,
+    "name": "Carte de spécialiste : Merlin"
+  },
+  {
     "id": 4486,
     "icon": 32556,
     "name": "de Drakenfer"
@@ -198,6 +213,11 @@
     "id": 8715,
     "icon": 32606,
     "name": "Carte de spécialiste : Foudroyeur"
+  },
+  {
+    "id": 8892,
+    "icon": 32614,
+    "name": "Carte de spécialiste : Thor"
   },
   {
     "id": 900,

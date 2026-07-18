@@ -23,10 +23,10 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 // Liste des cartes de spécialistes "de combat" utilisées en pratique pour les
 // Catacombes. Ajoute ici tout nouvel ID de carte sorti par Gameforge.
 const DEFAULT_IDS = [
-  901, 902, 909, 910, 4500, 4497, 4493, 4489, 4581, 8521, 8712, // épée
-  903, 904, 911, 912, 4501, 4498, 4492, 4488, 4582, 8522, 8713, // arc
-  905, 906, 913, 914, 4502, 4499, 4491, 4487, 4583, 8523, 8714, // mage
-  4486, 4485, 4437, 4532, 4580, 8524, 8715, // ma
+  901, 902, 909, 910, 4500, 4497, 4493, 4489, 4581, 8521, 8712, 8889, // épée
+  903, 904, 911, 912, 4501, 4498, 4492, 4488, 4582, 8522, 8713, 8890, // arc
+  905, 906, 913, 914, 4502, 4499, 4491, 4487, 4583, 8523, 8714, 8891, // mage
+  4486, 4485, 4437, 4532, 4580, 8524, 8715, 8892,// ma
   900, 907, 908, // autre (gratuits)
 ];
 
