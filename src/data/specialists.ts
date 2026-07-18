@@ -36,6 +36,7 @@ export const SPECIALISTS: Specialist[] = [
   { id: 4581, name: "Hacheur", cls: "epee", icon: 32576 },
   { id: 8521, name: "Chevalier dragon", cls: "epee", icon: 32588 },
   { id: 8712, name: "Broyeur de pierre", cls: "epee", icon: 32600 },
+  { id: 8889, name: "Achille", cls: "epee", icon: 32608 },
 
   // ── Archer ────────────────────────────────────────────────
   { id: 903, name: "Ranger", cls: "arc", icon: 32506 },
@@ -49,6 +50,7 @@ export const SPECIALISTS: Specialist[] = [
   { id: 4582, name: "Traqueur solaire", cls: "arc", icon: 32578 },
   { id: 8522, name: "Grenadier", cls: "arc", icon: 32590 },
   { id: 8713, name: "Chasseur nébuleux", cls: "arc", icon: 32602 },
+  { id: 8890, name: "Amiral Yi", cls: "arc", icon: 32610 },
 
   // ── Mage ──────────────────────────────────────────────────
   { id: 905, name: "Mage du feu", cls: "mage", icon: 32510 },
@@ -62,6 +64,7 @@ export const SPECIALISTS: Specialist[] = [
   { id: 4583, name: "Prêtre vaudou", cls: "mage", icon: 32580 },
   { id: 8523, name: "Gravitas", cls: "mage", icon: 32592 },
   { id: 8714, name: "Tempête de feu", cls: "mage", icon: 32604 },
+  { id: 8891, name: "Merlin", cls: "mage", icon: 32612 },
 
   // ── Expert en arts martiaux ───────────────────────────────
   { id: 4486, name: "Drakenfer", cls: "ma", icon: 32556 },
@@ -71,6 +74,7 @@ export const SPECIALISTS: Specialist[] = [
   { id: 4580, name: "Druide ardent", cls: "ma", icon: 32582 },
   { id: 8524, name: "Hydraupoing", cls: "ma", icon: 32594 },
   { id: 8715, name: "Foudroyeur", cls: "ma", icon: 32606 },
+  { id: 8892, name: "Thor", cls: "ma", icon: 32614 },
 
   // ── Autres (gratuits, occasionnels) ───────────────────────
   { id: 900, name: "Pyjama", cls: "autre", icon: 32500 },
